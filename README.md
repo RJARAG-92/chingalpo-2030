@@ -1,45 +1,52 @@
-# Chingalpo 2030
+# Asbel Mata — Identidad y perfil integral
 
-Repositorio privado de documentación, antecedentes, fuentes, decisiones y seguimiento documental del proyecto Chingalpo 2030.
+Repositorio documental privado e independiente para consolidar, validar y mantener la identidad, biografía y perfil personal y profesional de Asbel Mata, con trazabilidad de fuentes, entrevistas, respuestas y evidencias.
 
-## Propósito
+## 1. Propósito
 
-Centralizar la información disponible, preservar su trazabilidad y facilitar su revisión, actualización y validación por los responsables autorizados.
+Mantener una fuente documental organizada, verificable y actualizable sobre su trayectoria, experiencias, valores, intereses y motivaciones. Servirá como base para análisis descriptivos posteriores, distinguiendo hechos, declaraciones e interpretaciones.
 
-## Alcance documental
+## 2. Alcance
 
-- Antecedentes y diagnóstico territorial.
-- Documentación de planificación existente.
-- Identidad, biografía y trayectoria profesional de Asbel Mata.
-- Cuestionarios, respuestas, referencias a evidencias y observaciones.
-- Decisiones documentales e historial de cambios.
+Incluye identidad, biografía, formación, trayectoria profesional, participación comunitaria, deportiva y cultural, experiencias de liderazgo, valores, intereses, cuestionarios, respuestas, evidencias y validaciones.
 
-## Estructura prevista
+Excluye planificación electoral, campañas, estrategias de posicionamiento político y gestión del proyecto Chingalpo 2030. No constituye una evaluación psicológica ni acredita por sí mismo los antecedentes registrados.
 
-| Directorio | Contenido |
-| --- | --- |
-| `00-gobernanza/` | Alcance, responsabilidades y gestión documental. |
-| `01-diagnostico/` | Antecedentes y datos de contexto. |
-| `02-planificacion/` | Documentación de planificación. |
-| `03-identidad-y-trayectoria/` | Ficha biográfica, perfil descriptivo y fuentes. |
-| `04-ejecucion/` | Registros documentales por año. |
-| `05-plantillas/` | Formatos reutilizables. |
+## 3. Estructura prevista
 
-Los directorios se incorporarán progresivamente; esta tabla no implica que ya existan.
+| Directorio | Responsabilidad |
+|---|---|
+| `00-gobernanza/` | Propósito, reglas documentales y decisiones. |
+| `01-identidad/` | Identificación y convenciones de nombre. |
+| `02-biografia/` | Antecedentes y trayectoria de vida. |
+| `03-perfil/` | Perfil integral, valores y principios. |
+| `04-levantamiento/` | Cuestionarios, respuestas y entrevistas. |
+| `05-registros/` | Fuentes, evidencias, observaciones, mejoras y trazabilidad. |
+| `06-validaciones/` | Revisiones y aprobaciones. |
+| `07-plantillas/` | Formatos reutilizables. |
 
-## Gestión documental
+Los directorios se incorporarán progresivamente, sin crear archivos vacíos innecesarios.
 
-- Utilizar Markdown en UTF-8 y nombres de archivo estables.
-- Conservar las respuestas originales y distinguirlas de su interpretación.
-- Identificar fuentes, observaciones y estados de validación.
-- Registrar cambios relevantes en Git y en `CHANGELOG.md`.
-- Mantener las evidencias originales en almacenamiento privado externo.
-- No incorporar datos personales innecesarios, credenciales ni documentos confidenciales al historial Git.
+## 4. Principios documentales
 
-## Acceso y privacidad
+Autenticidad, veracidad, verificabilidad, trazabilidad, privacidad, consentimiento, evolución, objetividad e independencia. Su formalización detallada queda pendiente en gobernanza.
 
-Uso interno. El acceso debe limitarse a integrantes autorizados. La publicación o difusión de información personal requiere revisión y autorización correspondiente. Un repositorio privado no sustituye los controles de acceso ni la minimización de datos.
+## 5. Flujo documental
 
-## Estado inicial
+Pregunta original → respuesta registrada → referencia a evidencia → sistematización → validación → actualización documental.
 
-Estructura en implementación. Los documentos y decisiones se incorporarán tras su revisión. No se consideran aprobados por el solo hecho de estar registrados.
+Conservar las respuestas originales autorizadas sin alterar su significado. Registrar aclaraciones por separado. Identificar las afirmaciones pendientes de verificación y no confundir autodescripciones con hechos acreditados.
+
+## 6. Privacidad y acceso
+
+Mantener el repositorio privado y limitar el acceso a personas autorizadas. Conservar evidencias originales y datos sensibles fuera de Git, en almacenamiento restringido. Registrar únicamente información necesaria y autorizada, utilizando referencias a las evidencias. No incluir documentos de identidad, conversaciones privadas completas, credenciales ni datos de terceros innecesarios.
+
+El archivo `.gitignore` no sustituye los controles de acceso ni elimina datos del historial Git.
+
+## 7. Versionamiento
+
+Usar Git para el historial y versiones documentales independientes. Mantener nombres de archivo estables, en minúsculas y separados por guiones. Conservar los identificadores BIO, PERF, OBS-BIO, EVI-BIO y DI existentes. Registrar cambios relevantes en `CHANGELOG.md`.
+
+## 8. Estado inicial
+
+Decisión DI-09: alcance independiente aprobado. La migración de la ficha biográfica BIO-AM-001 y del perfil PERF-AM-001 v1.0.0 está pendiente. Sus observaciones y estados de validación deberán conservarse.

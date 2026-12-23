@@ -1,26 +1,27 @@
-# Historial de cambios
+# Registro de cambios
 
-Registro de cambios documentales relevantes. Las modificaciones individuales se conservan en el historial de Git.
+Los cambios relevantes del repositorio se documentarán aquí. Las versiones de cada documento se gestionan de manera independiente.
 
 ## [Sin publicar]
 
-### Añadido
+### 2026-12-23 — Inicialización
 
-- README.md: propósito, alcance documental y estructura prevista.
-- .gitignore: exclusiones de archivos locales, credenciales y evidencias originales.
+#### Añadido
+
+- README.md: propósito, alcance, estructura prevista y reglas básicas de privacidad y trazabilidad.
+- .gitignore: exclusiones preventivas de evidencias originales, credenciales y archivos locales.
 - CHANGELOG.md: registro inicial de cambios.
 
-### Pendiente
+#### Decisiones
 
-- Revisar y aprobar los archivos raíz.
-- Incorporar los documentos de gobernanza.
-- Migrar los documentos existentes y registrar sus fuentes y estados de validación.
+- DI-09: establecimiento del repositorio documental independiente `asbel-mata-perfil`, con alcance personal y profesional.
+
+#### Pendiente
+
+- Formalizar la gobernanza documental.
+- Migrar los documentos existentes conservando sus identificadores, versiones y observaciones.
+- Consolidar cuestionarios, respuestas, registros y validaciones autorizados.
 
 ## Convenciones
 
-- Añadido: documentos o contenidos nuevos.
-- Modificado: actualizaciones sustanciales.
-- Corregido: errores o inconsistencias resueltos.
-- Retirado: contenidos que dejan de estar vigentes.
-
-Las versiones y fechas se registrarán al aprobar cada entrega documental.
+Registrar fecha, descripción y documentos o decisiones relacionados. Agrupar los cambios cuando corresponda en Añadido, Modificado, Corregido y Eliminado. No registrar información personal sensible en este historial. La sección Sin publicar se mantendrá hasta aprobar una primera versión del repositorio.
