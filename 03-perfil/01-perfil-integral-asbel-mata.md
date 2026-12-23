@@ -11,7 +11,7 @@
 | Decisión asociada | DI-08 |
 | Entregable | ENT-04 |
 | Versión | 1.0.0 |
-| Estado | Propuesto |
+| Estado | Aprobado |
 | Clasificación | Uso interno |
 | Fuente principal | [BIO-AM-001 v1.0.0](../02-biografia/01-ficha-biografica-asbel-mata.md) |
 | Validación | Pendiente de aprobación personal |
@@ -101,27 +101,7 @@ Estas experiencias permiten identificar antecedentes de ejercicio de responsabil
 
 ## 8. Valores, principios y filosofía personal
 
-Síntesis preliminar. El detalle se trasladará a PERF-AM-002 cuando se apruebe; hasta entonces se conserva aquí.
-
-### 8.1. Valores identificados
-
-| Elemento | Origen | Estado |
-|---|---|---|
-| Amor por su tierra | Enseñanzas familiares | Informado |
-| Amor por la familia | Enseñanzas familiares | Informado |
-| Superación | Enseñanzas familiares | Informado |
-| Responsabilidad | Autodescripción curricular | Por validar |
-| Compromiso | Autodescripción curricular | Por validar |
-| Lealtad | Autodescripción curricular | Por validar |
-| Dedicación | Autodescripción curricular | Por validar |
-| Disciplina | Declaración personal | Por profundizar |
-| Constancia | Declaración personal | Por profundizar |
-
-### 8.2. Filosofía personal
-
-**Interpretación del equipo: «Querer es poder».** Convicción de que la voluntad y la determinación permiten afrontar las limitaciones y realizar las cosas que uno se propone.
-
-Interpretación aclarada durante el levantamiento de información, pendiente de ratificación personal.
+La información preliminar de valores familiares, personales y profesionales, pertenencia territorial, principios y filosofía personal se desarrolla en [PERF-AM-002](02-valores-y-principios.md). Sus ocho dimensiones permanecen pendientes de validación integral. La interpretación «querer es poder» requiere ratificación directa.
 
 ## 9. Intereses personales y profesionales
 
@@ -208,20 +188,20 @@ Las 43 preguntas consolidadas previamente constituyen el instrumento de levantam
 
 | Versión | Alcance | Estado |
 |---|---|---|
-| 1.0.0 | Perfil descriptivo inicial: identidad, orígenes, trayectoria y motivaciones declaradas. | Elaborado, pendiente de aprobación |
+| 1.0.0 | Perfil descriptivo inicial: identidad, orígenes, trayectoria y motivaciones declaradas. | Aprobado documentalmente |
 | 2.0.0 | Perfil personal ampliado: valores, liderazgo, comportamiento y decisiones. | Previsto |
 | 3.0.0 | Perfil integral validado: información contrastada, observaciones resueltas y aprobación personal. | Previsto |
 
-## 15. Propuesta de aprobación
+## 15. Aprobación documental
 
 | Campo | Descripción |
 |---|---|
-| Decisión propuesta | DI-08 |
+| Decisión | DI-08 |
 | Denominación | Aprobación del perfil integral inicial de Asbel Mata |
 | Versión | 1.0.0 |
 | Alcance | Perfil personal, académico, profesional, comunitario, deportivo y cultural |
 | Condición | Sujeto a validación y mejora progresiva |
-| Estado | Pendiente de aprobación |
+| Estado | Aprobado documentalmente el 23/12/2026 |
 | Archivo | `01-perfil-integral-asbel-mata.md` |
 
 Esta versión constituye una línea base descriptiva de uso interno. No implica una verificación independiente de los antecedentes ni establece un arquetipo definitivo de personalidad o liderazgo. La divulgación de datos personales requiere consentimiento y validación previa.
@@ -238,7 +218,7 @@ Esta versión constituye una línea base descriptiva de uso interno. No implica 
 | PERF-05 | BIO-08 |
 | PERF-06 | BIO-07 |
 | PERF-07 | BIO-02.07, entrevistas pendientes |
-| PERF-08 | BIO-09 |
+| PERF-08 | BIO-09, PERF-AM-002 |
 | PERF-09 | BIO-06, BIO-08.03, entrevistas pendientes |
 | PERF-10 | Entrevistas pendientes |
 | PERF-11 | Entrevistas pendientes |
@@ -257,3 +237,5 @@ Los antecedentes se remiten a BIO-AM-001; las declaraciones no equivalen a hecho
 |---|---|---|---|
 | 1.0.0 | 22/12/2026 | Propuesta descriptiva inicial | Propuesto |
 | 1.0.0 | 23/12/2026 | Adaptación previa a aprobación: MIG-10 a MIG-16, trazabilidad y referencias | Propuesto |
+
+| 1.0.0 | 23/12/2026 | Aprobación inicial y separación del detalle de valores en PERF-AM-002 | Aprobado |

@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Código | GOV-03 |
-| Versión | 1.2.0 |
+| Versión | 1.3.0 |
 | Estado | Aprobado |
 | Fecha de creación | 23/12/2026 |
 | Fecha de aprobación | 23/12/2026 |
@@ -47,7 +47,7 @@ Registrar las decisiones relevantes relacionadas con la identidad, biografía, p
 | DI-05 | Principios de gestión de identidad | Aprobada |
 | DI-06 | Validación de consistencia de identidad | Aprobada |
 | DI-07 | Consolidación de la ficha biográfica inicial | Aprobada |
-| DI-08 | Consolidación del perfil integral inicial | Propuesta |
+| DI-08 | Consolidación del perfil integral inicial | Aprobada |
 | DI-09 | Repositorio documental independiente | Aprobada |
 | DI-10 | Aprobación del propósito y alcance | Aprobada |
 | DI-11 | Aprobación del estándar de gestión documental | Aprobada |
@@ -150,17 +150,17 @@ Los estudios en curso deberán identificarse explícitamente como tales.
 
 ### DI-08 — Consolidación del perfil integral inicial
 
-**Estado:** Propuesta.
+**Estado:** Aprobada.
 
-**Contexto:** Se ha elaborado una primera versión descriptiva del perfil integral de Asbel.
+**Fecha de aprobación:** 23/12/2026.
 
-**Propuesta:** Consolidar PERF-AM-001 v1.0.0 como versión inicial, diferenciando las dimensiones desarrolladas, parciales y pendientes.
+**Decisión:** Aprobar PERF-AM-001 y PERF-AM-002 v1.0.0 como líneas base descriptivas de uso interno, con las adaptaciones MIG-10 a MIG-23.
 
-**Justificación:** Establecer una línea base documental para posteriores ampliaciones y validaciones del perfil.
+**Justificación:** Separar la síntesis integral del detalle de valores y preservar la trazabilidad biográfica.
 
-**Pendiente:** Confirmar la aprobación de la versión inicial y su incorporación al repositorio.
+**Consecuencias:** Cierre documental de REP-08; permanecen pendientes la validación personal, las evidencias y el levantamiento adicional. No autoriza divulgación.
 
-**Documentos relacionados:** PERF-AM-001, BIO-AM-001 y registro de mejoras.
+**Documentos relacionados:** PERF-AM-001, PERF-AM-002, BIO-AM-001.
 
 ## 7. Decisiones de gobernanza documental
 
@@ -294,3 +294,5 @@ Los estudios en curso deberán identificarse explícitamente como tales.
 | 1.0.0 | 23/12/2026 | Consolidación y aprobación inicial del registro de decisiones DI-01 a DI-12. |
 | 1.1.0 | 23/12/2026 | Aprobación de DI-06 y documentos IDN-01 e IDN-02. |
 | 1.2.0 | 23/12/2026 | Aprobación de DI-07 como línea base documental. |
+
+| 1.3.0 | 23/12/2026 | Aprobación de DI-08 y cierre documental de REP-08. |
