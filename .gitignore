@@ -1,27 +1,47 @@
-# Evidencias originales y almacenamiento local
-/evidencias/
-/evidencias-originales/
-/privado/
-**/evidencias-originales/
-**/privado/
-
-# Credenciales y configuraciones locales
+# Credenciales y configuración local
 .env
 .env.*
 !.env.example
 *.pem
 *.key
+*.pfx
+*.p12
+credentials.json
+secrets/
 
-# Archivos temporales y copias locales
+# Evidencias originales y datos privados (almacenar fuera de Git)
+evidencias/
+evidencias-originales/
+privado/
+confidencial/
+whatsapp/
+grabaciones/
+*.pdf
+*.docx
+*.xlsx
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.mov
+*.zip
+*.7z
+
+# Temporales y sistema operativo
 *.tmp
 *.bak
 *.swp
-*~
 ~$*
-
-# Sistema operativo y editor
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Configuración local del editor
 .vscode/
 .idea/
+.obsidian/
