@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Código | GOV-03 |
-| Versión | 1.3.0 |
+| Versión | 1.4.0 |
 | Estado | Aprobado |
 | Fecha de creación | 23/12/2026 |
 | Fecha de aprobación | 23/12/2026 |
@@ -52,6 +52,7 @@ Registrar las decisiones relevantes relacionadas con la identidad, biografía, p
 | DI-10 | Aprobación del propósito y alcance | Aprobada |
 | DI-11 | Aprobación del estándar de gestión documental | Aprobada |
 | DI-12 | Aprobación del registro de decisiones | Aprobada |
+| DI-13 | Fecha de corte y levantamiento prospectivo | Aprobada |
 
 ## 5. Decisiones de identidad
 
@@ -246,6 +247,17 @@ Los estudios en curso deberán identificarse explícitamente como tales.
 
 **Documento relacionado:** GOV-03 v1.0.0.
 
+### DI-13 — Fecha de corte y levantamiento prospectivo
+
+- Estado: Aprobada.
+- Fecha de propuesta y aprobación: 23/12/2026.
+- Contexto: reconstruir todas las preguntas históricas supone esfuerzo desproporcionado.
+- Alternativas: reconstrucción retrospectiva completa o línea base histórica con trazabilidad prospectiva.
+- Decisión: aprobar MIG-24 a MIG-31 reformuladas, establecer el 23/12/2026 como fecha de corte, conservar BIO y PERF como línea base, recuperar antecedentes originales solo cuando sean necesarios y comenzar la numeración formal desde CUE-001.
+- Justificación: reducir carga documental sin perder información consolidada.
+- Consecuencias: reconocer las limitaciones de trazabilidad histórica y registrar los nuevos levantamientos con detalle y acceso restringido a originales.
+- Documentos relacionados: GOV-02, BIO-AM-001, PERF-AM-001, PERF-AM-002, 04-levantamiento/README.md.
+
 ## 8. Procedimiento para registrar nuevas decisiones
 
 1. Identificar la necesidad de una decisión.
@@ -294,5 +306,6 @@ Los estudios en curso deberán identificarse explícitamente como tales.
 | 1.0.0 | 23/12/2026 | Consolidación y aprobación inicial del registro de decisiones DI-01 a DI-12. |
 | 1.1.0 | 23/12/2026 | Aprobación de DI-06 y documentos IDN-01 e IDN-02. |
 | 1.2.0 | 23/12/2026 | Aprobación de DI-07 como línea base documental. |
-
 | 1.3.0 | 23/12/2026 | Aprobación de DI-08 y cierre documental de REP-08. |
+
+| 1.4.0 | 23/12/2026 | Aprobación de DI-13 y habilitación de REP-09. |
