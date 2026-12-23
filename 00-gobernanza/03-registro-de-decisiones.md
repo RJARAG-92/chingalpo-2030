@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Código | GOV-03 |
-| Versión | 1.4.0 |
+| Versión | 1.5.0 |
 | Estado | Aprobado |
 | Fecha de creación | 23/12/2026 |
 | Fecha de aprobación | 23/12/2026 |
@@ -53,6 +53,7 @@ Registrar las decisiones relevantes relacionadas con la identidad, biografía, p
 | DI-11 | Aprobación del estándar de gestión documental | Aprobada |
 | DI-12 | Aprobación del registro de decisiones | Aprobada |
 | DI-13 | Fecha de corte y levantamiento prospectivo | Aprobada |
+| DI-14 | Centralización de registros y trazabilidad | Propuesta |
 
 ## 5. Decisiones de identidad
 
@@ -258,6 +259,15 @@ Los estudios en curso deberán identificarse explícitamente como tales.
 - Consecuencias: reconocer las limitaciones de trazabilidad histórica y registrar los nuevos levantamientos con detalle y acceso restringido a originales.
 - Documentos relacionados: GOV-02, BIO-AM-001, PERF-AM-001, PERF-AM-002, 04-levantamiento/README.md.
 
+### DI-14 — Centralización de registros y trazabilidad
+
+- Estado: Propuesta, preparada el 23/12/2026.
+- Contexto: REP-10 centraliza los inventarios históricos en REG-01 a REG-04 y requiere REG-05 para vincular fuentes, componentes y pendientes sin duplicación.
+- Decisión propuesta: adoptar MIG-61 a MIG-68, ratificar REG-05 y las revisiones estructurales BIO-AM-001 y PERF-AM-001 v1.1.0; dar por cerrado REP-10 documentalmente tras la ratificación.
+- Justificación: conservar identificadores y referencias y evitar divergencias entre inventarios.
+- Consecuencias: mantener la aprobación de la línea base DI-07 y DI-08; no acreditar evidencias ni cerrar observaciones adicionales. Las validaciones personales y el control de evidencias continúan pendientes.
+- Documentos relacionados: REG-01 a REG-05, BIO-AM-001, PERF-AM-001, PERF-AM-002 y LEV-01.
+
 ## 8. Procedimiento para registrar nuevas decisiones
 
 1. Identificar la necesidad de una decisión.
@@ -309,3 +319,4 @@ Los estudios en curso deberán identificarse explícitamente como tales.
 | 1.3.0 | 23/12/2026 | Aprobación de DI-08 y cierre documental de REP-08. |
 
 | 1.4.0 | 23/12/2026 | Aprobación de DI-13 y habilitación de REP-09. |
+| 1.5.0 | 23/12/2026 | Incorporación de DI-14 como propuesta; cierre técnico de REP-10 pendiente de ratificación. |

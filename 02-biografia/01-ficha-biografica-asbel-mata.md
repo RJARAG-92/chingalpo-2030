@@ -5,14 +5,14 @@
 | Campo | Valor |
 |---|---|
 | Código | BIO-AM-001 |
-| Versión | 1.0.0 |
-| Estado | Aprobado |
+| Versión | 1.1.0 |
+| Estado | Actualización documental; ratificación de DI-14 pendiente |
 | Fecha de aprobación | 23/12/2026 |
 | Fecha de creación | 16/12/2026 |
 | Fecha de actualización | 23/12/2026 |
 | Clasificación | Uso interno |
 | Documentos rectores | GOV-01, GOV-02 |
-| Decisión asociada | DI-07 (aprobada) |
+| Decisión asociada | DI-07 (línea base aprobada); DI-14 (propuesta) |
 | Validación integral | Pendiente |
 
 ### Propósito y alcance
@@ -500,100 +500,19 @@ Los intereses profesionales y tecnológicos identificados a partir de su trayect
 
 ## 11. Fuentes y trazabilidad
 
-| Código | Fuente histórica |
-|---|---|
-| FTE-01 | CV y documentación sustentatoria |
-| FTE-02 | Declaraciones directas de Asbel |
-| FTE-03 | Información del equipo |
-| FTE-04 | Registros públicos referenciados, por contrastar |
-| FTE-05 | Evidencias adicionales pendientes de recopilar (referencia histórica, no fuente verificada) |
+El catálogo histórico FTE-01 a FTE-05 se encuentra en [REG-01](../05-registros/01-registro-de-fuentes.md); las relaciones se conservan en [REG-05](../05-registros/05-matriz-de-trazabilidad.md). Los códigos de origen presentes en cada componente se mantienen. Las afirmaciones no verificadas se consideran informadas, no acreditadas.
 
-Los códigos se preservan hasta su migración al registro central. Las afirmaciones no verificadas se consideran informadas, no acreditadas.
+## 12. Observaciones
 
-## 12. Observaciones — inventario de transición a REP-10
+[REG-03](../05-registros/03-registro-de-observaciones.md) centraliza las 38 observaciones históricas y las validaciones adicionales por clasificar. OBS-BIO-35 continúa pendiente de ratificación directa.
 
-| Código | Observación y acción | Estado |
-|---|---|---|
-| OBS-BIO-01    | **Error en el año de nacimiento.**<br>Corregido a 25/05/1987.                                                  | Cerrada   |
-| OBS-BIO-02    | **Inconsistencia en el año del diplomado en Gestión Pública.**<br>Establecido conforme al certificado de 2024. | Cerrada   |
-| OBS-BIO-03    | **Inconsistencia en fechas de formación en ESAN.**<br>Establecido el periodo julio–octubre de 2020.            | Cerrada   |
-| OBS-BIO-04    | **Fecha incorrecta de término de experiencia hospitalaria.**<br>Confirmar fecha efectiva.                      | Pendiente |
-| OBS-BIO-05    | **Superposición de periodos laborales.**<br>Contrastar contratos y periodos efectivos.                         | Pendiente |
-| OBS-BIO-06.01 | **Confirmación de estudios actuales.**<br>Confirmado directamente por Asbel.                                   | Cerrada   |
-| OBS-BIO-06.02 | **Acreditación de estudios actuales.**<br>Recopilar constancias y denominaciones oficiales.                    | Pendiente |
-| OBS-BIO-07    | **Certificación OSCE desactualizada.**<br>Actualizada a certificación OECE.                                    | Cerrada   |
-| OBS-BIO-08    | **Posible duplicidad de registros de contratación.**<br>Contrastar registros 6 y 8.                            | Pendiente |
-| OBS-BIO-09    | **Experiencia ONPE registrada como vigente.**<br>Actualizada a octubre de 2026.                                | Cerrada   |
-| OBS-BIO-10    | **Institución educativa de primaria.**<br>Confirmar denominación oficial.                                      | Pendiente |
-| OBS-BIO-11    | **Periodos de formación escolar.**<br>Precisar años de inicio y culminación.                                   | Pendiente |
-| OBS-BIO-12    | **Edad y año de salida del distrito.**<br>Confirmar traslado a Chimbote.                                       | Pendiente |
-| OBS-BIO-13    | **Terrenos agrícolas.**<br>Confirmar titularidad y ubicación.                                                  | Pendiente |
-| OBS-BIO-14    | **Productos agrícolas.**<br>Confirmar cultivos actuales.                                                       | Pendiente |
-| OBS-BIO-15    | **Organizaciones comunitarias.**<br>Identificar organizaciones y colaboraciones.                               | Pendiente |
-| OBS-BIO-16    | **Equipos de fútbol.**<br>Identificar clubes y periodos.                                                       | Pendiente |
-| OBS-BIO-17    | **Iniciativa financiada por Llamkasun Perú.**<br>Confirmar denominación, alcance y contribución.               | Pendiente |
-| OBS-BIO-18    | **Participación en reuniones comunales.**<br>Identificar actividades desde 2024.                               | Pendiente |
-| OBS-BIO-19    | **Documentos de gestión comunitaria.**<br>Recopilar solicitudes y expedientes.                                 | Pendiente |
-| OBS-BIO-20    | **Proyectos comunitarios.**<br>Identificar responsabilidades y resultados.                                     | Pendiente |
-| OBS-BIO-21    | **Participación en Copa Perú.**<br>Precisar años, equipos y competencias.                                      | Pendiente |
-| OBS-BIO-22    | **Logros deportivos.**<br>Identificar títulos y reconocimientos.                                               | Pendiente |
-| OBS-BIO-23    | **Selección de fútbol UCV.**<br>Precisar periodo y evidencias.                                                 | Pendiente |
-| OBS-BIO-24    | **Presidencia del Club Juventud Chingalpo.**<br>Recopilar acta de elección.                                    | Pendiente |
-| OBS-BIO-25    | **Resultados de Copa Perú 2022.**<br>Contrastar resultados oficiales.                                          | Pendiente |
-| OBS-BIO-26    | **Gestiones económicas y deportivas.**<br>Documentar actividades de recaudación.                               | Pendiente |
-| OBS-BIO-27    | **Campeonatos organizados.**<br>Identificar eventos y periodos.                                                | Pendiente |
-| OBS-BIO-28    | **Trayectoria dirigencial.**<br>Recopilar fotografías, actas y publicaciones.                                  | Pendiente |
-| OBS-BIO-29    | **Colaboración en festividades.**<br>Identificar actividades específicas.                                      | Pendiente |
-| OBS-BIO-30    | **Conservación de costumbres ancestrales.**<br>Identificar actividades realizadas.                             | Pendiente |
-| OBS-BIO-31    | **Promoción de lugares turísticos y culturales.**<br>Identificar lugares y contribuciones.                     | Pendiente |
-| OBS-BIO-32    | **Otras iniciativas culturales.**<br>Confirmar participación.                                                  | Pendiente |
-| OBS-BIO-33 | Confirmar transcripción de primera respuesta sobre experiencias personales. | Pendiente |
-| OBS-BIO-34 | Precisar sentido de disciplina y constancia. | Pendiente |
-| OBS-BIO-35 | Interpretación de poder aclarada por el equipo; ratificación directa pendiente. | Pendiente |
-| OBS-BIO-36 | Precisar ejemplos de ineficiencias observadas. | Pendiente |
-| OBS-BIO-37 | Precisar dimensiones de calidad de vida. | Pendiente |
+## 13. Evidencias
 
-Validaciones adicionales: nombre legal, antecedentes municipales familiares, fecha diaria de término ONPE, valores, intereses y aspiraciones, habilitación profesional. La aclaración de OBS-BIO-35 no equivale a ratificación de Asbel.
+[REG-02](../05-registros/02-registro-de-evidencias.md) centraliza las 20 referencias históricas. La versión original muestra 7/20 sin identificar cuáles fueron marcadas. No se presume recopilación ni ausencia; verificar individualmente. Los originales sensibles permanecerán fuera del repositorio.
 
-## 13. Evidencias — inventario de transición a REP-10
+## 14. Mejoras
 
-| Código | Descripción | Estado |
-|---|---|---|
-| EVI-BIO-01.01 | Documento de identidad para verificación interna. | Por contrastar |
-| EVI-BIO-03.01 | Constancia actualizada de estudios de maestría. | Por contrastar |
-| EVI-BIO-04.01 | Constancia y programa oficial del diplomado de la Universidad del Pacífico. | Por contrastar |
-| EVI-BIO-02.01 | Registros oficiales de antecedentes municipales familiares. | Por contrastar |
-| EVI-BIO-02.02 | Documentación de formación escolar. | Por contrastar |
-| EVI-BIO-05.01 | Constancias laborales correspondientes a periodos inconsistentes. | Por contrastar |
-| EVI-BIO-05.02 | Constancia de término de labores en ONPE. | Por contrastar |
-| EVI-BIO-06.01 | Documentación de procedimientos de contratación pendientes de contrastación. | Por contrastar |
-| EVI-BIO-07.01 | Actas o registros de reuniones comunales. | Por contrastar |
-| EVI-BIO-07.02 | Solicitudes, expedientes y propuestas elaboradas. | Por contrastar |
-| EVI-BIO-07.03 | Documentación de proyectos comunitarios y contribuciones. | Por contrastar |
-| EVI-BIO-08.01 | Fotografías de trayectoria futbolística. | Por contrastar |
-| EVI-BIO-08.02 | Registros de participación en la selección de fútbol UCV. | Por contrastar |
-| EVI-BIO-08.03 | Registros de participación en Copa Perú como futbolista. | Por contrastar |
-| EVI-BIO-08.04 | Acta de elección como presidente del Club Juventud Chingalpo. | Por contrastar |
-| EVI-BIO-08.05 | Resultados oficiales de Copa Perú 2022. | Por contrastar |
-| EVI-BIO-08.06 | Evidencias de campeonatos organizados. | Por contrastar |
-| EVI-BIO-08.07 | Evidencias de colaboración cultural. | Por contrastar |
-| EVI-BIO-08.08 | Documentación de la iniciativa financiada por Llamkasun Perú. | Por contrastar |
-| EVI-BIO-08.09 | Diplomas, trofeos o reconocimientos, si existen. | Por contrastar |
-
-La versión original muestra 7/20 sin identificar cuáles fueron marcadas. No se presume recopilación ni ausencia; verificar individualmente. Los originales sensibles permanecerán fuera del repositorio.
-
-## 14. Mejoras — inventario de transición a REP-10
-
-| Código | Aspecto | Propósito |
-|---|---|---|
-| AM-BIO-01 | Sistematización de antecedentes       | Organizar las actividades realizadas desde 2024.                     |
-| AM-BIO-02 | Registro de participación comunitaria | Documentar actividades, responsabilidades y contribuciones.          |
-| AM-BIO-03 | Continuidad del servicio voluntario   | Dar seguimiento a compromisos comunitarios asumidos.                 |
-| AM-BIO-04 | Asistencia técnica comunitaria        | Atender necesidades comunitarias identificadas de manera voluntaria. |
-| AM-BIO-05 | Seguimiento de resultados             | Verificar resultados y reconocer contribuciones colectivas.          |
-| AM-BIO-06 | Transparencia y consentimiento        | Respetar la privacidad, autonomía comunitaria y normativa aplicable. |
-
-Son propuestas, no actividades ejecutadas.
+[REG-04](../05-registros/04-registro-de-mejoras.md) centraliza AM-BIO-01 a AM-BIO-06. Son propuestas históricas, no actividades ejecutadas ni compromisos.
 
 ## **15. Clasificación de información y privacidad**
 
@@ -622,7 +541,7 @@ Diez componentes abordados; siete desarrollados (BIO-01 a 06 y BIO-08), tres par
 
 ## 17. Documentos relacionados y siguientes acciones
 
-IDN-01, IDN-02, GOV-01, GOV-02, GOV-03, PERF-AM-001 y futuros registros de levantamiento, fuentes, evidencias, observaciones, mejoras y validación. Los inventarios de transición se conservarán aquí hasta verificar su traslado íntegro a REP-10; entonces se sustituirán por referencias. Validar con Asbel, completar BIO-07, 09 y 10, contrastar evidencias y obtener autorizaciones de difusión.
+IDN-01, IDN-02, GOV-01, GOV-02, GOV-03, PERF-AM-001, LEV-01 y REG-01 a REG-05. Se comprobó la conservación de los códigos históricos antes de sustituir los inventarios por referencias. REP-11 validación permanece pendiente. Validar con Asbel, completar BIO-07, 09 y 10, contrastar evidencias y obtener autorizaciones de difusión.
 
 ## 18. Control de cambios
 
@@ -630,5 +549,6 @@ IDN-01, IDN-02, GOV-01, GOV-02, GOV-03, PERF-AM-001 y futuros registros de levan
 |---|---|---|---|
 | 0.1.0 | 16/12/2026 | Consolidación original | Elaborado |
 | 1.0.0 | 23/12/2026 | Migración, actualización de BIO-02.07 y referencias a identidad | Aprobado |
+| 1.1.0 | 23/12/2026 | Centralización de inventarios y referencias REG-01 a REG-05; sin modificación de antecedentes | Pendiente de ratificación documental |
 
 Las versiones 0.2.0 y 0.3.0 previstas originalmente no se consideran publicadas. DI-07 aprobada como línea base documental; validación integral pendiente. No se realizó nueva auditoría del CV ni verificación externa.

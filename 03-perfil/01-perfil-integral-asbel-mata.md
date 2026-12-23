@@ -8,12 +8,12 @@
 | Fecha de creación | 22/12/2026 |
 | Fecha de actualización | 23/12/2026 |
 | Documentos rectores | GOV-01, GOV-02 |
-| Decisión asociada | DI-08 |
+| Decisión asociada | DI-08 (línea base aprobada); DI-14 (propuesta) |
 | Entregable | ENT-04 |
-| Versión | 1.0.0 |
-| Estado | Aprobado |
+| Versión | 1.1.0 |
+| Estado | Actualización documental; ratificación de DI-14 pendiente |
 | Clasificación | Uso interno |
-| Fuente principal | [BIO-AM-001 v1.0.0](../02-biografia/01-ficha-biografica-asbel-mata.md) |
+| Fuente principal | [BIO-AM-001 v1.1.0](../02-biografia/01-ficha-biografica-asbel-mata.md) |
 | Validación | Pendiente de aprobación personal |
 
 ## 1. Identidad personal
@@ -169,26 +169,16 @@ Este perfil constituye una descripción preliminar basada en sus antecedentes y 
 
 ## 13. Aspectos reservados para la versión 2.0.0
 
-| Código | Aspecto de mejora |
-|---|---|
-| MP-01 | Profundizar en su personalidad y autoconocimiento. |
-| MP-02 | Validar sus valores y principios personales. |
-| MP-03 | Documentar su estilo de liderazgo mediante experiencias concretas. |
-| MP-04 | Comprender su manejo de conflictos, críticas y emociones. |
-| MP-05 | Identificar sus criterios de toma de decisiones. |
-| MP-06 | Profundizar en su propósito de vida. |
-| MP-07 | Documentar su perspectiva sobre el desarrollo local y el servicio público. |
-| MP-08 | Completar sus aspiraciones personales y profesionales. |
-| MP-09 | Acreditar sus contribuciones sociales y comunitarias. |
-| MP-10 | Contrastar la coherencia entre sus declaraciones y experiencias. |
+Las mejoras MP-01 a MP-10 se administran en [REG-04](../05-registros/04-registro-de-mejoras.md). La versión 2.0.0 constituye el horizonte documental previsto; las prioridades y versiones objetivo individuales permanecen por definir.
 
-Las 43 preguntas consolidadas previamente constituyen el instrumento de levantamiento de información previsto para la segunda versión. Las observaciones y evidencias pendientes se gestionan en los registros OBS-BIO y EVI-BIO de la ficha biográfica.
+Las 43 preguntas consolidadas previamente constituyen el antecedente del instrumento de levantamiento previsto para la segunda versión. No se exige reconstrucción retrospectiva; el registro prospectivo se rige por DI-13 y LEV-01. Las observaciones y evidencias se administran en [REG-03](../05-registros/03-registro-de-observaciones.md) y [REG-02](../05-registros/02-registro-de-evidencias.md).
 
 ## 14. Hoja de evolución del documento
 
 | Versión | Alcance | Estado |
 |---|---|---|
 | 1.0.0 | Perfil descriptivo inicial: identidad, orígenes, trayectoria y motivaciones declaradas. | Aprobado documentalmente |
+| 1.1.0 | Centralización de referencias y registros; mantiene la línea base descriptiva. | Pendiente de ratificación documental |
 | 2.0.0 | Perfil personal ampliado: valores, liderazgo, comportamiento y decisiones. | Previsto |
 | 3.0.0 | Perfil integral validado: información contrastada, observaciones resueltas y aprobación personal. | Previsto |
 
@@ -209,27 +199,11 @@ Esta versión constituye una línea base descriptiva de uso interno. No implica 
 
 ## 16. Matriz de trazabilidad
 
-| Dimensión | Referencia principal |
-|---|---|
-| PERF-01 | IDN-01, BIO-01, BIO-02 |
-| PERF-02 | BIO-03, BIO-04 |
-| PERF-03 | BIO-05, BIO-06 |
-| PERF-04 | BIO-02.05, BIO-02.06 |
-| PERF-05 | BIO-08 |
-| PERF-06 | BIO-07 |
-| PERF-07 | BIO-02.07, entrevistas pendientes |
-| PERF-08 | BIO-09, PERF-AM-002 |
-| PERF-09 | BIO-06, BIO-08.03, entrevistas pendientes |
-| PERF-10 | Entrevistas pendientes |
-| PERF-11 | Entrevistas pendientes |
-| PERF-12 | BIO-02.07, BIO-10.07 |
-| PERF-13 | BIO-06, BIO-09.05, entrevistas pendientes |
-| PERF-14 | BIO-10 |
-| PERF-15 | Evidencias y validaciones transversales |
+Las 15 dimensiones PERF-01 a PERF-15 y sus referencias originales se conservan en [REG-05](../05-registros/05-matriz-de-trazabilidad.md). Una relación documental no acredita cualidades personales ni sustituye la validación de las declaraciones.
 
 ## 17. Criterios de interpretación y mantenimiento
 
-Los antecedentes se remiten a BIO-AM-001; las declaraciones no equivalen a hechos verificados y las interpretaciones requieren ratificación. No se infieren rasgos de personalidad ni capacidades a partir de cargos. Las preguntas se gestionarán en REP-09 y las mejoras en REP-10, conservando los identificadores hasta verificar el traslado. La información es de uso interno y no autoriza difusión.
+Los antecedentes se remiten a BIO-AM-001; las declaraciones no equivalen a hechos verificados y las interpretaciones requieren ratificación. No se infieren rasgos de personalidad ni capacidades a partir de cargos. Las preguntas se gestionan en LEV-01; las mejoras y la trazabilidad en REG-04 y REG-05. Se comprobó el traslado de los identificadores históricos. La información es de uso interno y no autoriza difusión.
 
 ## 18. Control de cambios
 
@@ -239,3 +213,4 @@ Los antecedentes se remiten a BIO-AM-001; las declaraciones no equivalen a hecho
 | 1.0.0 | 23/12/2026 | Adaptación previa a aprobación: MIG-10 a MIG-16, trazabilidad y referencias | Propuesto |
 
 | 1.0.0 | 23/12/2026 | Aprobación inicial y separación del detalle de valores en PERF-AM-002 | Aprobado |
+| 1.1.0 | 23/12/2026 | Centralización de mejoras y referencias de trazabilidad | Pendiente de ratificación documental |
