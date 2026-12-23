@@ -1,0 +1,27 @@
+# Evidencias originales y almacenamiento local
+/evidencias/
+/evidencias-originales/
+/privado/
+**/evidencias-originales/
+**/privado/
+
+# Credenciales y configuraciones locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Archivos temporales y copias locales
+*.tmp
+*.bak
+*.swp
+*~
+~$*
+
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
