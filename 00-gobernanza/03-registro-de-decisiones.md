@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Código | GOV-03 |
-| Versión | 1.1.0 |
+| Versión | 1.2.0 |
 | Estado | Aprobado |
 | Fecha de creación | 23/12/2026 |
 | Fecha de aprobación | 23/12/2026 |
@@ -46,7 +46,7 @@ Registrar las decisiones relevantes relacionadas con la identidad, biografía, p
 | DI-04 | Uso de títulos profesionales y académicos | Aprobada |
 | DI-05 | Principios de gestión de identidad | Aprobada |
 | DI-06 | Validación de consistencia de identidad | Aprobada |
-| DI-07 | Consolidación de la ficha biográfica inicial | Propuesta |
+| DI-07 | Consolidación de la ficha biográfica inicial | Aprobada |
 | DI-08 | Consolidación del perfil integral inicial | Propuesta |
 | DI-09 | Repositorio documental independiente | Aprobada |
 | DI-10 | Aprobación del propósito y alcance | Aprobada |
@@ -134,15 +134,17 @@ Los estudios en curso deberán identificarse explícitamente como tales.
 
 ### DI-07 — Consolidación de la ficha biográfica inicial
 
-**Estado:** Propuesta.
+**Estado:** Aprobada.
+
+**Fecha de aprobación:** 23/12/2026.
 
 **Contexto:** Se ha desarrollado una ficha biográfica estructurada mediante los componentes BIO-01 a BIO-10.
 
-**Propuesta:** Consolidar BIO-AM-001 como documento biográfico de referencia, conservando sus fuentes, observaciones y evidencias pendientes.
+**Decisión:** Aprobar BIO-AM-001 v1.0.0 como documento biográfico de referencia, conservando sus fuentes, observaciones y evidencias pendientes.
 
 **Justificación:** Centralizar los antecedentes y experiencias de vida de Asbel.
 
-**Pendiente:** Revisar la versión existente, confirmar su estado y aprobar su incorporación al repositorio independiente.
+**Pendiente:** Validación integral con Asbel, contrastación de evidencias y migración de inventarios a REP-10.
 
 **Documentos relacionados:** BIO-AM-001 y registros biográficos.
 
@@ -291,3 +293,4 @@ Los estudios en curso deberán identificarse explícitamente como tales.
 |---|---|---|
 | 1.0.0 | 23/12/2026 | Consolidación y aprobación inicial del registro de decisiones DI-01 a DI-12. |
 | 1.1.0 | 23/12/2026 | Aprobación de DI-06 y documentos IDN-01 e IDN-02. |
+| 1.2.0 | 23/12/2026 | Aprobación de DI-07 como línea base documental. |
